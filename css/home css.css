@@ -88,7 +88,11 @@ body {
 
 
 
-.ak{position:absolute;right: 3rem;}
+.ak{float:right;}
+@media screen and (max-width: 600px) {
+  .ak{float:none;clear:both;}
+  .ak ul{display:flex;justify-content:center;}
+}
 
 
 footer {

@@ -136,7 +136,11 @@ li a:hover{
 
 #a{position: relative;bottom: 0px;}
 
-.ak{position:absolute;right: 3rem;}
+.ak{float:right;}
+@media screen and (max-width: 600px) {
+  .ak{float:none;clear:both;}
+  .ak ul{display:flex;justify-content:center;}
+}
 
 h2,h1{font-family: Calisto MT;margin: 1rem;}
 
